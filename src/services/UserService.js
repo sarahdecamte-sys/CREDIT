@@ -2187,7 +2187,7 @@ const initialUsers = [
 
   },
   {
-    code: "07074860451",
+    code: "07074860452",
     motDePasse: "260823",
     nom: "Victoria Delima",
     email: "victoria.delima@gmail.com",
@@ -2375,7 +2375,7 @@ const initialUsers = [
 ];
 
 // ==================== USER SERVICE ====================
-const DATA_VERSION = 4;
+const DATA_VERSION = 3;
 
 const UserService = {
   initializeUsers() {
