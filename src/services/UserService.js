@@ -235,6 +235,69 @@ const initialUsers = [
     }
   },
   {
+    code: "05014860451",
+    motDePasse: "260823",
+    nom: "Françoise Lucianne",
+    email: "francois.lucianne@email.com",
+    telephone: "+33 6 12 34 56 78",
+    adresse: "15 Rue de la Paix, 75002 Paris",
+    solde: 3000000.75,
+    devise: "EUR",
+    symboleDevise: "€",
+    numeroCompte: "FR76 3000 5000 0200 0123 4567 890",
+    iban: "FR76 3000 5000 0200 0123 4567 890",
+    bic: "AGFRPPXXX",
+    agence: "Agence Paris Opéra - 29 Boulevard des Capucines, 75009 Paris",
+    dateOuverture: "15/03/2022",
+    statut: "actif",
+    dateBlocage: null,
+    dateAttestation: "05/12/2024",
+    notification: null,
+    transactions: [
+      { date: '25/11/2025', libelle: 'Virement Notaire - Succession', debit: '', credit: '1500000.00' },
+      { date: '26/11/2025', libelle: 'Virement entrant', debit: '', credit: '250000.00' },
+      { date: '27/11/2025', libelle: 'Frais de gestion compte', debit: '45.00', credit: '' },
+      { date: '28/11/2025', libelle: 'Achat Bijouterie Cartier', debit: '8500.00', credit: '' },
+      { date: '30/11/2025', libelle: 'Restaurant Le Grand Véfour', debit: '320.75', credit: '' }
+    ],
+    relevesMensuels: [
+      { mois: 'décembre', annee: '2025', dateGeneration: '02/12/2025' },
+      { mois: 'novembre', annee: '2025', dateGeneration: '01/11/2025' },
+      { mois: 'octobre', annee: '2025', dateGeneration: '01/10/2025' }
+    ],
+    virements: [
+      { date: '20/11/2025', beneficiaire: 'EDF', montant: -85.50, statut: 'Effectué' },
+      { date: '18/11/2025', beneficiaire: 'Marie Dubois', montant: -200.00, statut: 'Effectué' },
+      { date: '15/11/2025', beneficiaire: 'Loyer', montant: -950.00, statut: 'Effectué' },
+    ],
+    depots: [
+      { type: 'Dépôt de chèque', date: '15/11/2025', montant: 1250.00, icon: '📝' },
+      { type: 'Dépôt espèces', date: '10/11/2025', montant: 500.00, icon: '💵' },
+    ],
+    decouvert: [
+      { id: 1, date: '05/12/2025', montant: -250, duree: 3, frais: 7.5 },
+      { id: 2, date: '28/11/2025', montant: -180, duree: 5, frais: 9.0 },
+      { id: 3, date: '15/11/2025', montant: -320, duree: 2, frais: 6.4 },
+      { id: 4, date: '01/11/2025', montant: -150, duree: 4, frais: 6.0 },
+      { id: 5, date: '20/10/2025', montant: -280, duree: 6, frais: 16.8 },
+      { id: 6, date: '05/10/2025', montant: -200, duree: 3, frais: 6.0 }
+    ],
+    conseiller: {
+      nom: 'Marie Martin',
+      telephone: '+33 6 23 45 67 89',
+      email: 'marie.martin@banque.fr',
+    },
+    notaire: {
+      nom: "MAÎTRE SOPHIE BERNARD",
+      prenom: "Sophie",
+      titre: "NOTAIRE",
+      adresse: "45 Avenue Montaigne",
+      ville: "75008 PARIS",
+      telephone: " +33 6 42 89 33 44",
+      email: "sophie.bernard@notaire-paris.fr"
+    }
+  },
+  {
     code: "33333444444",
     motDePasse: "123456",
     nom: "Cressida Emilie",
