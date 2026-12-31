@@ -2438,7 +2438,7 @@ const initialUsers = [
 ];
 
 // ==================== USER SERVICE ====================
-const DATA_VERSION = 3;
+const DATA_VERSION = 5;
 
 const UserService = {
   initializeUsers() {
